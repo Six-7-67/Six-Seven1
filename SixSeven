@@ -1,0 +1,1521 @@
+--[=[
+.d8888. d888888b db    db        .d8888. d88888b db    db d88888b d8b   db 
+88'  YP   `88'   `8b  d8'        88'  YP 88'     88    88 88'     888o  88 
+`8bo.      88     `8bd8'         `8bo.   88ooooo Y8    8P 88ooooo 88V8o 88 
+  `Y8b.    88     .dPYb.  C8888D   `Y8b. 88~~~~~ `8b  d8' 88~~~~~ 88 V8o88 
+db   8D   .88.   .8P  Y8.        db   8D 88.      `8bd8'  88.     88  V888 
+`8888Y' Y888888P YP    YP        `8888Y' Y88888P    YP    Y88888P VP   V8P (Six-Seven)
+]=]
+
+-- Six-Seven Is W.I.P.
+local SixSeven = {};
+
+-- StarterGui.SixSevenGui
+SixSeven["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+SixSeven["1"]["Name"] = [[SixSevenGui]];
+SixSeven["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.SixSevenGui.SixSeven
+SixSeven["2"] = Instance.new("Frame", SixSeven["1"]);
+SixSeven["2"]["BorderSizePixel"] = 0;
+SixSeven["2"]["BackgroundColor3"] = Color3.fromRGB(46, 46, 46);
+SixSeven["2"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+SixSeven["2"]["Size"] = UDim2.new(0.74405, 0, 0.78125, 0);
+SixSeven["2"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+SixSeven["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["2"]["Name"] = [[SixSeven]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.UICorner
+SixSeven["3"] = Instance.new("UICorner", SixSeven["2"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.UIStroke
+SixSeven["4"] = Instance.new("UIStroke", SixSeven["2"]);
+SixSeven["4"]["Thickness"] = 3;
+SixSeven["4"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar
+SixSeven["5"] = Instance.new("Frame", SixSeven["2"]);
+SixSeven["5"]["BorderSizePixel"] = 0;
+SixSeven["5"]["BackgroundColor3"] = Color3.fromRGB(68, 68, 68);
+SixSeven["5"]["Size"] = UDim2.new(0.98947, 0, 0.08889, 0);
+SixSeven["5"]["Position"] = UDim2.new(0.00526, 0, 0.01, 0);
+SixSeven["5"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["5"]["Name"] = [[SixSevenTitleBar]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.UICorner
+SixSeven["6"] = Instance.new("UICorner", SixSeven["5"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.UIStroke
+SixSeven["7"] = Instance.new("UIStroke", SixSeven["5"]);
+SixSeven["7"]["Thickness"] = 3;
+SixSeven["7"]["Color"] = Color3.fromRGB(36, 36, 36);
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.SixSeven
+SixSeven["8"] = Instance.new("TextLabel", SixSeven["5"]);
+SixSeven["8"]["TextWrapped"] = true;
+SixSeven["8"]["BorderSizePixel"] = 0;
+SixSeven["8"]["TextSize"] = 14;
+SixSeven["8"]["TextScaled"] = true;
+SixSeven["8"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["8"]["FontFace"] = Font.new([[rbxasset://fonts/families/FredokaOne.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["8"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+SixSeven["8"]["BackgroundTransparency"] = 1;
+SixSeven["8"]["RichText"] = true;
+SixSeven["8"]["Size"] = UDim2.new(1, 0, 1, 0);
+SixSeven["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["8"]["Text"] = [[Six-Seven]];
+SixSeven["8"]["Name"] = [[SixSeven]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.SixSeven.UITextSizeConstraint
+SixSeven["9"] = Instance.new("UITextSizeConstraint", SixSeven["8"]);
+SixSeven["9"]["MaxTextSize"] = 40;
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.CloseButton
+SixSeven["a"] = Instance.new("TextButton", SixSeven["5"]);
+SixSeven["a"]["TextWrapped"] = true;
+SixSeven["a"]["RichText"] = true;
+SixSeven["a"]["BorderSizePixel"] = 0;
+SixSeven["a"]["TextSize"] = 40;
+SixSeven["a"]["Active"] = false;
+SixSeven["a"]["TextScaled"] = true;
+SixSeven["a"]["TextColor3"] = Color3.fromRGB(255, 0, 5);
+SixSeven["a"]["BackgroundColor3"] = Color3.fromRGB(46, 46, 46);
+SixSeven["a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["a"]["Size"] = UDim2.new(0.04815, 0, 0.875, 0);
+SixSeven["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["a"]["Text"] = [[x]];
+SixSeven["a"]["Name"] = [[CloseButton]];
+SixSeven["a"]["Visible"] = false;
+SixSeven["a"]["Position"] = UDim2.new(0.95077, 0, 0.04, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.CloseButton.UICorner
+SixSeven["b"] = Instance.new("UICorner", SixSeven["a"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.CloseButton.UIStroke
+SixSeven["c"] = Instance.new("UIStroke", SixSeven["a"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.CloseButton.CloseButton
+SixSeven["d"] = Instance.new("LocalScript", SixSeven["a"]);
+SixSeven["d"]["Name"] = [[CloseButton]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.CloseButton.UITextSizeConstraint
+SixSeven["e"] = Instance.new("UITextSizeConstraint", SixSeven["a"]);
+SixSeven["e"]["MaxTextSize"] = 40;
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.CloseButton.UIAspectRatioConstraint
+SixSeven["f"] = Instance.new("UIAspectRatioConstraint", SixSeven["a"]);
+SixSeven["f"]["AspectRatio"] = 1.00802;
+SixSeven["f"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select
+SixSeven["10"] = Instance.new("Frame", SixSeven["2"]);
+SixSeven["10"]["BorderSizePixel"] = 0;
+SixSeven["10"]["BackgroundColor3"] = Color3.fromRGB(101, 101, 101);
+SixSeven["10"]["Size"] = UDim2.new(0.98855, 0, 0.1, 0);
+SixSeven["10"]["Position"] = UDim2.new(0.00405, 0, 0.10667, 0);
+SixSeven["10"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["10"]["Name"] = [[Select]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select.UICorner
+SixSeven["11"] = Instance.new("UICorner", SixSeven["10"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select.UIStroke
+SixSeven["12"] = Instance.new("UIStroke", SixSeven["10"]);
+SixSeven["12"]["Thickness"] = 3;
+SixSeven["12"]["Color"] = Color3.fromRGB(101, 101, 101);
+SixSeven["12"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select.Main
+SixSeven["13"] = Instance.new("TextButton", SixSeven["10"]);
+SixSeven["13"]["TextWrapped"] = true;
+SixSeven["13"]["RichText"] = true;
+SixSeven["13"]["BorderSizePixel"] = 0;
+SixSeven["13"]["TextSize"] = 14;
+SixSeven["13"]["TextScaled"] = true;
+SixSeven["13"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["13"]["BackgroundColor3"] = Color3.fromRGB(71, 71, 71);
+SixSeven["13"]["FontFace"] = Font.new([[rbxasset://fonts/families/Ubuntu.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["13"]["Size"] = UDim2.new(0.3306, 0, 1, 0);
+SixSeven["13"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["13"]["Text"] = [[Main]];
+SixSeven["13"]["Name"] = [[Main]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select.Main.UICorner
+SixSeven["14"] = Instance.new("UICorner", SixSeven["13"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select.AFK
+SixSeven["15"] = Instance.new("TextButton", SixSeven["10"]);
+SixSeven["15"]["TextWrapped"] = true;
+SixSeven["15"]["RichText"] = true;
+SixSeven["15"]["BorderSizePixel"] = 0;
+SixSeven["15"]["TextSize"] = 14;
+SixSeven["15"]["TextScaled"] = true;
+SixSeven["15"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["15"]["BackgroundColor3"] = Color3.fromRGB(71, 71, 71);
+SixSeven["15"]["FontFace"] = Font.new([[rbxasset://fonts/families/Ubuntu.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["15"]["Size"] = UDim2.new(0.3306, 0, 1, 0);
+SixSeven["15"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["15"]["Text"] = [[AFK]];
+SixSeven["15"]["Name"] = [[AFK]];
+SixSeven["15"]["Position"] = UDim2.new(0.3347, 0, 0, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select.AFK.UICorner
+SixSeven["16"] = Instance.new("UICorner", SixSeven["15"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select.Other
+SixSeven["17"] = Instance.new("TextButton", SixSeven["10"]);
+SixSeven["17"]["TextWrapped"] = true;
+SixSeven["17"]["RichText"] = true;
+SixSeven["17"]["BorderSizePixel"] = 0;
+SixSeven["17"]["TextSize"] = 14;
+SixSeven["17"]["TextScaled"] = true;
+SixSeven["17"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["17"]["BackgroundColor3"] = Color3.fromRGB(71, 71, 71);
+SixSeven["17"]["FontFace"] = Font.new([[rbxasset://fonts/families/Ubuntu.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["17"]["Size"] = UDim2.new(0.3306, 0, 1, 0);
+SixSeven["17"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["17"]["Text"] = [[Other]];
+SixSeven["17"]["Name"] = [[Other]];
+SixSeven["17"]["Position"] = UDim2.new(0.6694, 0, 0, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select.Other.UICorner
+SixSeven["18"] = Instance.new("UICorner", SixSeven["17"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Select.TabController
+SixSeven["19"] = Instance.new("LocalScript", SixSeven["10"]);
+SixSeven["19"]["Name"] = [[TabController]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK
+SixSeven["1a"] = Instance.new("Frame", SixSeven["2"]);
+SixSeven["1a"]["BorderSizePixel"] = 0;
+SixSeven["1a"]["BackgroundColor3"] = Color3.fromRGB(51, 51, 51);
+SixSeven["1a"]["Size"] = UDim2.new(0.98855, 0, 0.76, 0);
+SixSeven["1a"]["Position"] = UDim2.new(0.00526, 0, 0.22222, 0);
+SixSeven["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["1a"]["Name"] = [[AFK]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.UICorner
+SixSeven["1b"] = Instance.new("UICorner", SixSeven["1a"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.UIStroke
+SixSeven["1c"] = Instance.new("UIStroke", SixSeven["1a"]);
+SixSeven["1c"]["Thickness"] = 3;
+SixSeven["1c"]["Color"] = Color3.fromRGB(91, 91, 91);
+SixSeven["1c"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton
+SixSeven["1d"] = Instance.new("TextButton", SixSeven["1a"]);
+SixSeven["1d"]["TextWrapped"] = true;
+SixSeven["1d"]["BorderSizePixel"] = 0;
+SixSeven["1d"]["TextSize"] = 14;
+SixSeven["1d"]["TextScaled"] = true;
+SixSeven["1d"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["1d"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["1d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["1d"]["Size"] = UDim2.new(0.48601, 0, 0.2924, 0);
+SixSeven["1d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["1d"]["Text"] = [[Auto Cache]];
+SixSeven["1d"]["Position"] = UDim2.new(0.00851, 0, 0.03509, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UICorner
+SixSeven["1e"] = Instance.new("UICorner", SixSeven["1d"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UIStroke
+SixSeven["1f"] = Instance.new("UIStroke", SixSeven["1d"]);
+SixSeven["1f"]["Thickness"] = 3;
+SixSeven["1f"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["1f"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["1f"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+SixSeven["20"] = Instance.new("LocalScript", SixSeven["1d"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton
+SixSeven["21"] = Instance.new("TextButton", SixSeven["1a"]);
+SixSeven["21"]["TextWrapped"] = true;
+SixSeven["21"]["BorderSizePixel"] = 0;
+SixSeven["21"]["TextSize"] = 14;
+SixSeven["21"]["TextScaled"] = true;
+SixSeven["21"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["21"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["21"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["21"]["Size"] = UDim2.new(0.48601, 0, 0.2924, 0);
+SixSeven["21"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["21"]["Text"] = [[Auto Miner]];
+SixSeven["21"]["Position"] = UDim2.new(0.00851, 0, 0.3538, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UICorner
+SixSeven["22"] = Instance.new("UICorner", SixSeven["21"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UIStroke
+SixSeven["23"] = Instance.new("UIStroke", SixSeven["21"]);
+SixSeven["23"]["Thickness"] = 3;
+SixSeven["23"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["23"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["23"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+SixSeven["24"] = Instance.new("LocalScript", SixSeven["21"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton
+SixSeven["25"] = Instance.new("TextButton", SixSeven["1a"]);
+SixSeven["25"]["TextWrapped"] = true;
+SixSeven["25"]["BorderSizePixel"] = 0;
+SixSeven["25"]["TextSize"] = 14;
+SixSeven["25"]["TextScaled"] = true;
+SixSeven["25"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["25"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["25"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["25"]["Size"] = UDim2.new(0.48601, 0, 0.2924, 0);
+SixSeven["25"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["25"]["Text"] = [[Auto Email]];
+SixSeven["25"]["Position"] = UDim2.new(0.00851, 0, 0.67251, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UICorner
+SixSeven["26"] = Instance.new("UICorner", SixSeven["25"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UIStroke
+SixSeven["27"] = Instance.new("UIStroke", SixSeven["25"]);
+SixSeven["27"]["Thickness"] = 3;
+SixSeven["27"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["27"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["27"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+SixSeven["28"] = Instance.new("LocalScript", SixSeven["25"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton
+SixSeven["29"] = Instance.new("TextButton", SixSeven["1a"]);
+SixSeven["29"]["TextWrapped"] = true;
+SixSeven["29"]["BorderSizePixel"] = 0;
+SixSeven["29"]["TextSize"] = 14;
+SixSeven["29"]["TextScaled"] = true;
+SixSeven["29"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["29"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["29"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["29"]["Size"] = UDim2.new(0.48708, 0, 0.2924, 0);
+SixSeven["29"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["29"]["Text"] = [[Auto Something]];
+SixSeven["29"]["Position"] = UDim2.new(0.50409, 0, 0.03509, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UICorner
+SixSeven["2a"] = Instance.new("UICorner", SixSeven["29"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UIStroke
+SixSeven["2b"] = Instance.new("UIStroke", SixSeven["29"]);
+SixSeven["2b"]["Thickness"] = 3;
+SixSeven["2b"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["2b"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["2b"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+SixSeven["2c"] = Instance.new("LocalScript", SixSeven["29"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton
+SixSeven["2d"] = Instance.new("TextButton", SixSeven["1a"]);
+SixSeven["2d"]["TextWrapped"] = true;
+SixSeven["2d"]["BorderSizePixel"] = 0;
+SixSeven["2d"]["TextSize"] = 14;
+SixSeven["2d"]["TextScaled"] = true;
+SixSeven["2d"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["2d"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["2d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["2d"]["Size"] = UDim2.new(0.48708, 0, 0.2924, 0);
+SixSeven["2d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["2d"]["Text"] = [[Auto something else]];
+SixSeven["2d"]["Position"] = UDim2.new(0.50409, 0, 0.3538, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UICorner
+SixSeven["2e"] = Instance.new("UICorner", SixSeven["2d"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UIStroke
+SixSeven["2f"] = Instance.new("UIStroke", SixSeven["2d"]);
+SixSeven["2f"]["Thickness"] = 3;
+SixSeven["2f"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["2f"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["2f"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+SixSeven["30"] = Instance.new("LocalScript", SixSeven["2d"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton
+SixSeven["31"] = Instance.new("TextButton", SixSeven["1a"]);
+SixSeven["31"]["TextWrapped"] = true;
+SixSeven["31"]["BorderSizePixel"] = 0;
+SixSeven["31"]["TextSize"] = 14;
+SixSeven["31"]["TextScaled"] = true;
+SixSeven["31"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["31"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["31"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["31"]["Size"] = UDim2.new(0.48689, 0, 0.2924, 0);
+SixSeven["31"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["31"]["Text"] = [[Anti AFK]];
+SixSeven["31"]["Position"] = UDim2.new(0.50409, 0, 0.67251, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UICorner
+SixSeven["32"] = Instance.new("UICorner", SixSeven["31"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.UIStroke
+SixSeven["33"] = Instance.new("UIStroke", SixSeven["31"]);
+SixSeven["33"]["Thickness"] = 3;
+SixSeven["33"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["33"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["33"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+SixSeven["34"] = Instance.new("LocalScript", SixSeven["31"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other
+SixSeven["35"] = Instance.new("Frame", SixSeven["2"]);
+SixSeven["35"]["Visible"] = false;
+SixSeven["35"]["BorderSizePixel"] = 0;
+SixSeven["35"]["BackgroundColor3"] = Color3.fromRGB(51, 51, 51);
+SixSeven["35"]["Size"] = UDim2.new(0.98855, 0, 0.76, 0);
+SixSeven["35"]["Position"] = UDim2.new(0.00526, 0, 0.22222, 0);
+SixSeven["35"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["35"]["Name"] = [[Other]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.UICorner
+SixSeven["36"] = Instance.new("UICorner", SixSeven["35"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.UIStroke
+SixSeven["37"] = Instance.new("UIStroke", SixSeven["35"]);
+SixSeven["37"]["Thickness"] = 3;
+SixSeven["37"]["Color"] = Color3.fromRGB(91, 91, 91);
+SixSeven["37"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton
+SixSeven["38"] = Instance.new("TextButton", SixSeven["35"]);
+SixSeven["38"]["TextWrapped"] = true;
+SixSeven["38"]["BorderSizePixel"] = 0;
+SixSeven["38"]["TextSize"] = 14;
+SixSeven["38"]["TextScaled"] = true;
+SixSeven["38"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["38"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["38"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["38"]["Size"] = UDim2.new(0.4254, 0, 0.2924, 0);
+SixSeven["38"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["38"]["Text"] = [[Fly]];
+SixSeven["38"]["Position"] = UDim2.new(0.00851, 0, 0.03509, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.UICorner
+SixSeven["39"] = Instance.new("UICorner", SixSeven["38"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.UIStroke
+SixSeven["3a"] = Instance.new("UIStroke", SixSeven["38"]);
+SixSeven["3a"]["Thickness"] = 3;
+SixSeven["3a"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["3a"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["3a"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.LocalScript
+SixSeven["3b"] = Instance.new("LocalScript", SixSeven["38"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton
+SixSeven["3c"] = Instance.new("TextButton", SixSeven["35"]);
+SixSeven["3c"]["TextWrapped"] = true;
+SixSeven["3c"]["BorderSizePixel"] = 0;
+SixSeven["3c"]["TextSize"] = 14;
+SixSeven["3c"]["TextScaled"] = true;
+SixSeven["3c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["3c"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["3c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["3c"]["Size"] = UDim2.new(0.4254, 0, 0.2924, 0);
+SixSeven["3c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["3c"]["Text"] = [[Noclip]];
+SixSeven["3c"]["Position"] = UDim2.new(0.00851, 0, 0.3538, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.UICorner
+SixSeven["3d"] = Instance.new("UICorner", SixSeven["3c"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.UIStroke
+SixSeven["3e"] = Instance.new("UIStroke", SixSeven["3c"]);
+SixSeven["3e"]["Thickness"] = 3;
+SixSeven["3e"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["3e"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["3e"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.LocalScript
+SixSeven["3f"] = Instance.new("LocalScript", SixSeven["3c"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton
+SixSeven["40"] = Instance.new("TextButton", SixSeven["35"]);
+SixSeven["40"]["TextWrapped"] = true;
+SixSeven["40"]["BorderSizePixel"] = 0;
+SixSeven["40"]["TextSize"] = 14;
+SixSeven["40"]["TextScaled"] = true;
+SixSeven["40"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["40"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["40"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["40"]["Size"] = UDim2.new(0.4254, 0, 0.2924, 0);
+SixSeven["40"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["40"]["Text"] = [[Infinite Money]];
+SixSeven["40"]["Position"] = UDim2.new(0.00851, 0, 0.67251, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.UICorner
+SixSeven["41"] = Instance.new("UICorner", SixSeven["40"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.UIStroke
+SixSeven["42"] = Instance.new("UIStroke", SixSeven["40"]);
+SixSeven["42"]["Thickness"] = 3;
+SixSeven["42"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["42"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["42"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.LocalScript
+SixSeven["43"] = Instance.new("LocalScript", SixSeven["40"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main
+SixSeven["44"] = Instance.new("Frame", SixSeven["2"]);
+SixSeven["44"]["Visible"] = false;
+SixSeven["44"]["BorderSizePixel"] = 0;
+SixSeven["44"]["BackgroundColor3"] = Color3.fromRGB(51, 51, 51);
+SixSeven["44"]["Size"] = UDim2.new(0.98855, 0, 0.76, 0);
+SixSeven["44"]["Position"] = UDim2.new(0.00526, 0, 0.22222, 0);
+SixSeven["44"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["44"]["Name"] = [[Main]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.UICorner
+SixSeven["45"] = Instance.new("UICorner", SixSeven["44"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.UIStroke
+SixSeven["46"] = Instance.new("UIStroke", SixSeven["44"]);
+SixSeven["46"]["Thickness"] = 3;
+SixSeven["46"]["Color"] = Color3.fromRGB(91, 91, 91);
+SixSeven["46"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton
+SixSeven["47"] = Instance.new("TextButton", SixSeven["44"]);
+SixSeven["47"]["TextWrapped"] = true;
+SixSeven["47"]["BorderSizePixel"] = 0;
+SixSeven["47"]["TextSize"] = 14;
+SixSeven["47"]["TextScaled"] = true;
+SixSeven["47"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["47"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["47"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["47"]["Size"] = UDim2.new(0.4254, 0, 0.2924, 0);
+SixSeven["47"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["47"]["Text"] = [[Six-Seven]];
+SixSeven["47"]["Position"] = UDim2.new(0.00851, 0, 0.03509, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.UICorner
+SixSeven["48"] = Instance.new("UICorner", SixSeven["47"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.UIStroke
+SixSeven["49"] = Instance.new("UIStroke", SixSeven["47"]);
+SixSeven["49"]["Thickness"] = 3;
+SixSeven["49"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["49"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["49"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.LocalScript
+SixSeven["4a"] = Instance.new("LocalScript", SixSeven["47"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton
+SixSeven["4b"] = Instance.new("TextButton", SixSeven["44"]);
+SixSeven["4b"]["TextWrapped"] = true;
+SixSeven["4b"]["BorderSizePixel"] = 0;
+SixSeven["4b"]["TextSize"] = 14;
+SixSeven["4b"]["TextScaled"] = true;
+SixSeven["4b"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["4b"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["4b"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["4b"]["Size"] = UDim2.new(0.4254, 0, 0.2924, 0);
+SixSeven["4b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["4b"]["Text"] = [[Six-7]];
+SixSeven["4b"]["Position"] = UDim2.new(0.00851, 0, 0.3538, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.UICorner
+SixSeven["4c"] = Instance.new("UICorner", SixSeven["4b"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.UIStroke
+SixSeven["4d"] = Instance.new("UIStroke", SixSeven["4b"]);
+SixSeven["4d"]["Thickness"] = 3;
+SixSeven["4d"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["4d"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["4d"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.LocalScript
+SixSeven["4e"] = Instance.new("LocalScript", SixSeven["4b"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton
+SixSeven["4f"] = Instance.new("TextButton", SixSeven["44"]);
+SixSeven["4f"]["TextWrapped"] = true;
+SixSeven["4f"]["BorderSizePixel"] = 0;
+SixSeven["4f"]["TextSize"] = 14;
+SixSeven["4f"]["TextScaled"] = true;
+SixSeven["4f"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["4f"]["BackgroundColor3"] = Color3.fromRGB(81, 81, 81);
+SixSeven["4f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+SixSeven["4f"]["Size"] = UDim2.new(0.4254, 0, 0.2924, 0);
+SixSeven["4f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["4f"]["Text"] = [[6-7]];
+SixSeven["4f"]["Position"] = UDim2.new(0.00851, 0, 0.67251, 0);
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.UICorner
+SixSeven["50"] = Instance.new("UICorner", SixSeven["4f"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.UIStroke
+SixSeven["51"] = Instance.new("UIStroke", SixSeven["4f"]);
+SixSeven["51"]["Thickness"] = 3;
+SixSeven["51"]["Color"] = Color3.fromRGB(68, 68, 68);
+SixSeven["51"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+SixSeven["51"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Center;
+
+
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.LocalScript
+SixSeven["52"] = Instance.new("LocalScript", SixSeven["4f"]);
+
+
+
+-- StarterGui.SixSevenGui.SixSevenButton
+SixSeven["53"] = Instance.new("ImageButton", SixSeven["1"]);
+SixSeven["53"]["BorderSizePixel"] = 0;
+SixSeven["53"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+SixSeven["53"]["Image"] = [[rbxassetid://91116178301010]];
+SixSeven["53"]["Size"] = UDim2.new(0.04019, 0, 0.06944, 0);
+SixSeven["53"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+SixSeven["53"]["Name"] = [[SixSevenButton]];
+SixSeven["53"]["Position"] = UDim2.new(0.89442, 0, 0.11632, 0);
+
+
+-- StarterGui.SixSevenGui.SixSevenButton.UICorner
+SixSeven["54"] = Instance.new("UICorner", SixSeven["53"]);
+SixSeven["54"]["CornerRadius"] = UDim.new(1, 0);
+
+
+-- StarterGui.SixSevenGui.SixSevenButton.CloseButton
+SixSeven["55"] = Instance.new("LocalScript", SixSeven["53"]);
+SixSeven["55"]["Name"] = [[CloseButton]];
+
+
+-- StarterGui.SixSevenGui.SixSevenButton.UIStroke
+SixSeven["56"] = Instance.new("UIStroke", SixSeven["53"]);
+SixSeven["56"]["Thickness"] = 3;
+
+
+-- StarterGui.SixSevenGui.SixSevenButton.UIAspectRatioConstraint
+SixSeven["57"] = Instance.new("UIAspectRatioConstraint", SixSeven["53"]);
+SixSeven["57"]["AspectType"] = Enum.AspectType.ScaleWithParentSize;
+
+
+-- StarterGui.SixSevenGui.SixSevenWarningScript
+SixSeven["58"] = Instance.new("LocalScript", SixSeven["1"]);
+SixSeven["58"]["Name"] = [[SixSevenWarningScript]];
+
+
+-- StarterGui.SixSevenGui.SixSeven.SixSevenTitleBar.CloseButton.CloseButton
+local function C_d()
+local script = SixSeven["d"];
+	local closeButton = script.Parent
+	local screenGui = closeButton:FindFirstAncestorWhichIsA("ScreenGui")
+	
+	closeButton.MouseButton1Click:Connect(function()
+		if screenGui then
+			-- 1. Find and destroy all LocalScripts inside the UI to instantly kill loops
+			for _, descendant in ipairs(screenGui:GetDescendants()) do
+				if descendant:IsA("LocalScript") then
+					descendant:Destroy()
+				end
+			end
+	
+			-- 2. Destroy the screen GUI itself
+			screenGui:Destroy()
+		end
+	end)
+	
+end;
+task.spawn(C_d);
+-- StarterGui.SixSevenGui.SixSeven.Select.TabController
+local function C_19()
+local script = SixSeven["19"];
+	local buttonContainer = script.Parent
+	local mainFrame = buttonContainer.Parent 
+	local tabs = {
+		Main = mainFrame:WaitForChild("Main"),
+		AFK = mainFrame:WaitForChild("AFK"),
+		Other = mainFrame:WaitForChild("Other")
+	}
+	local function switchTab(tabName)
+		for _, tabFrame in pairs(tabs) do
+			tabFrame.Visible = false
+		end
+		if tabs[tabName] then
+			tabs[tabName].Visible = true
+		end
+	end
+	for _, child in ipairs(buttonContainer:GetChildren()) do
+		if child:IsA("TextButton") or child:IsA("ImageButton") then
+			if tabs[child.Name] then
+				child.MouseButton1Click:Connect(function()
+					switchTab(child.Name)
+				end)
+			end
+		end
+	end
+	
+end;
+task.spawn(C_19);
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+local function C_20()
+local script = SixSeven["20"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255)
+	local sixseven = Color3.fromRGB(0, 0, 0)
+	button.TextColor3 = sixseven
+	
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		else
+			button.TextColor3 = sixseven
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+	
+end;
+task.spawn(C_20);
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+local function C_24()
+local script = SixSeven["24"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255)
+	local sixseven = Color3.fromRGB(0, 0, 0)
+	button.TextColor3 = sixseven
+	
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		else
+			button.TextColor3 = sixseven
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+	
+end;
+task.spawn(C_24);
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+local function C_28()
+local script = SixSeven["28"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255)
+	local sixseven = Color3.fromRGB(0, 0, 0)
+	button.TextColor3 = sixseven
+	
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		else
+			button.TextColor3 = sixseven
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+	
+end;
+task.spawn(C_28);
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+local function C_2c()
+local script = SixSeven["2c"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255)
+	local sixseven = Color3.fromRGB(0, 0, 0)
+	button.TextColor3 = sixseven
+	
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		else
+			button.TextColor3 = sixseven
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+	
+end;
+task.spawn(C_2c);
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+local function C_30()
+local script = SixSeven["30"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255)
+	local sixseven = Color3.fromRGB(0, 0, 0)
+	button.TextColor3 = sixseven
+	
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		else
+			button.TextColor3 = sixseven
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+	
+end;
+task.spawn(C_30);
+-- StarterGui.SixSevenGui.SixSeven.AFK.TextButton.LocalScript
+local function C_34()
+local script = SixSeven["34"];
+	local Players = game:GetService("Players")
+	local VirtualUser = game:GetService("VirtualUser")
+	
+	local button = script.Parent
+	local isActive = false
+	local colorActive = Color3.fromRGB(255, 255, 255)
+	local colorInactive = Color3.fromRGB(0, 0, 0)
+	
+	button.TextColor3 = colorInactive
+	local afkConnection = nil
+	local localPlayer = Players.LocalPlayer
+	
+	local function onButtonClicked()
+		isActive = not isActive
+		if afkConnection then
+			afkConnection:Disconnect()
+			afkConnection = nil
+		end
+	
+		if isActive then
+			button.TextColor3 = colorActive
+			afkConnection = localPlayer.Idled:Connect(function()
+				VirtualUser:Button2Down(Vector2.new(0, 0), workspace.CurrentCamera.CFrame)
+				task.wait(0.1)
+				VirtualUser:Button2Up(Vector2.new(0, 0), workspace.CurrentCamera.CFrame)
+			end)
+		else
+			button.TextColor3 = colorInactive
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+end;
+task.spawn(C_34);
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.LocalScript
+local function C_3b()
+local script = SixSeven["3b"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255) -- Active Color (White)
+	local sixseven = Color3.fromRGB(0, 0, 0)       -- Inactive Color (Black)
+	
+	button.TextColor3 = sixseven
+	
+	-- Flying core variables
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	local player = Players.LocalPlayer
+	local camera = workspace.CurrentCamera
+	
+	local flying = false
+	local speed = 50 
+	local bg, bv 
+	
+	-- 1. Define the start function
+	local function startFlying()
+		-- Dynamic fetching: Always gets the alive character model
+		local character = player.Character or player.CharacterAdded:Wait()
+		local rootPart = character:WaitForChild("HumanoidRootPart")
+		local humanoid = character:WaitForChild("Humanoid")
+	
+		if bg then bg:Destroy() end
+		if bv then bv:Destroy() end
+	
+		-- FIXED: Capitalized Vector3
+		bg = Instance.new("BodyGyro")
+		bg.MaxTorque = Vector3.new(4e5, 4e5, 4e5)
+		bg.CFrame = rootPart.CFrame
+		bg.Parent = rootPart
+	
+		-- FIXED: Capitalized Vector3
+		bv = Instance.new("BodyVelocity")
+		bv.MaxForce = Vector3.new(4e5, 4e5, 4e5) 
+		bv.Velocity = Vector3.new(0, 0, 0)
+		bv.Parent = rootPart
+	
+		humanoid.PlatformStand = true
+		flying = true
+	
+		task.spawn(function()
+			-- Loops while active and safely stops if character parts are destroyed
+			while flying and character and rootPart and rootPart.Parent and script.Parent do
+				RunService.RenderStepped:Wait()
+				if bg and bv then
+					bg.CFrame = camera.CFrame
+	
+					local moveDir = humanoid.MoveDirection
+					if moveDir.Magnitude > 0 then
+						local look = camera.CFrame.LookVector
+						local right = camera.CFrame.RightVector
+	
+						local flatLook = Vector3.new(look.X, 0, look.Z).Unit
+						local flatRight = Vector3.new(right.X, 0, right.Z).Unit
+	
+						local forwardMovement = moveDir:Dot(flatLook)
+						local sidewaysMovement = moveDir:Dot(flatRight)
+	
+						bv.Velocity = (look * forwardMovement + right * sidewaysMovement) * speed
+					else
+						bv.Velocity = Vector3.new(0, 0, 0)
+					end
+				end
+			end
+		end)
+	end
+	
+	-- 2. Define the stop function
+	local function stopFlying()
+		flying = false 
+		local character = player.Character
+		if character then
+			local humanoid = character:FindFirstChildOfClass("Humanoid")
+			if humanoid then
+				humanoid.PlatformStand = false
+			end
+		end
+		if bg then bg:Destroy() bg = nil end
+		if bv then bv:Destroy() bv = nil end
+	end
+	
+	-- 3. Click Handler logic
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			startFlying() 
+		else
+			button.TextColor3 = sixseven
+			stopFlying()  
+		end
+	end
+	
+	-- 4. Event connection
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+end;
+task.spawn(C_3b);
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.LocalScript
+local function C_3f()
+local script = SixSeven["3f"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255) -- Active Color (White)
+	local sixseven = Color3.fromRGB(0, 0, 0)       -- Inactive Color (Black)
+	
+	button.TextColor3 = sixseven
+	
+	-- Flying & Noclip core variables
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	local player = Players.LocalPlayer
+	local camera = workspace.CurrentCamera
+	
+	local flying = false
+	local speed = 50
+	local bg, bv 
+	local noclipConnection = nil -- Stores the loop that disables collisions
+	
+	-- 1. Define the start function (Fly + Noclip)
+	local function startFlying()
+		local character = player.Character or player.CharacterAdded:Wait()
+		local rootPart = character:WaitForChild("HumanoidRootPart")
+		local humanoid = character:WaitForChild("Humanoid")
+	
+		if bg then bg:Destroy() end
+		if bv then bv:Destroy() end
+	
+		bg = Instance.new("BodyGyro")
+		bg.MaxTorque = Vector3.new(4e5, 4e5, 4e5)
+		bg.CFrame = rootPart.CFrame
+		bg.Parent = rootPart
+	
+		bv = Instance.new("BodyVelocity")
+		bv.MaxForce = Vector3.new(4e5, 4e5, 4e5) 
+		bv.Velocity = Vector3.new(0, 0, 0)
+		bv.Parent = rootPart
+	
+		humanoid.PlatformStand = true
+		flying = true 
+	
+		-- NEW: Start Noclip Loop
+		if noclipConnection then noclipConnection:Disconnect() end
+		noclipConnection = RunService.Stepped:Connect(function()
+			if flying and character then
+				for _, part in ipairs(character:GetDescendants()) do
+					if part:IsA("BasePart") and part.CanCollide then
+						part.CanCollide = false
+					end
+				end
+			end
+		end)
+	
+		task.spawn(function()
+			while flying and character and rootPart and rootPart.Parent and script.Parent do
+				RunService.RenderStepped:Wait()
+				bg.CFrame = camera.CFrame
+	
+				local moveDir = humanoid.MoveDirection
+				if moveDir.Magnitude > 0 then
+					local look = camera.CFrame.LookVector
+					local right = camera.CFrame.RightVector
+	
+					local flatLook = Vector3.new(look.X, 0, look.Z).Unit
+					local flatRight = Vector3.new(right.X, 0, right.Z).Unit
+	
+					local forwardMovement = moveDir:Dot(flatLook)
+					local sidewaysMovement = moveDir:Dot(flatRight)
+	
+					bv.Velocity = (look * forwardMovement + right * sidewaysMovement) * speed
+				else
+					bv.Velocity = Vector3.new(0, 0, 0)
+				end
+			end
+		end)
+	end
+	
+	-- 2. Define the stop function (Disables Fly + Noclip)
+	local function stopFlying()
+		flying = false 
+	
+		-- NEW: Cleanly stop Noclip loop
+		if noclipConnection then
+			noclipConnection:Disconnect()
+			noclipConnection = nil
+		end
+	
+		local character = player.Character
+		if character then
+			local humanoid = character:FindFirstChildOfClass("Humanoid")
+			if humanoid then
+				humanoid.PlatformStand = false
+			end
+			-- Re-enable collisions immediately upon turning off
+			for _, part in ipairs(character:GetDescendants()) do
+				if part:IsA("BasePart") then
+					-- HumanoidRootPart should never collide normally, leave it false
+					if part.Name ~= "HumanoidRootPart" then
+						part.CanCollide = true
+					end
+				end
+			end
+		end
+	
+		if bg then bg:Destroy() bg = nil end
+		if bv then bv:Destroy() bv = nil end
+	end
+	
+	-- 3. Click Handler logic
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			startFlying() 
+		else
+			button.TextColor3 = sixseven
+			stopFlying()  
+		end
+	end
+	
+	-- 4. Event connection
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+end;
+task.spawn(C_3f);
+-- StarterGui.SixSevenGui.SixSeven.Other.TextButton.LocalScript
+local function C_43()
+local script = SixSeven["43"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255)
+	local sixseven = Color3.fromRGB(0, 0, 0)
+	button.TextColor3 = sixseven
+	
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			game.Players.LocalPlayer:Kick("Six-Seven")
+		else
+			button.TextColor3 = sixseven
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+end;
+task.spawn(C_43);
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.LocalScript
+local function C_4a()
+local script = SixSeven["4a"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255)
+	local sixseven = Color3.fromRGB(0, 0, 0)
+	button.TextColor3 = sixseven
+	
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		else
+			button.TextColor3 = sixseven
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+	
+end;
+task.spawn(C_4a);
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.LocalScript
+local function C_4e()
+local script = SixSeven["4e"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255)
+	local sixseven = Color3.fromRGB(0, 0, 0)
+	button.TextColor3 = sixseven
+	
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		else
+			button.TextColor3 = sixseven
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+	
+end;
+task.spawn(C_4e);
+-- StarterGui.SixSevenGui.SixSeven.Main.TextButton.LocalScript
+local function C_52()
+local script = SixSeven["52"];
+	local button = script.Parent
+	local isActive = false
+	local sixseven2 = Color3.fromRGB(255, 255, 255)
+	local sixseven = Color3.fromRGB(0, 0, 0)
+	button.TextColor3 = sixseven
+	
+	local function onButtonClicked()
+		isActive = not isActive
+	
+		if isActive then
+			button.TextColor3 = sixseven2
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		else
+			button.TextColor3 = sixseven
+			--[[
+				   /$$$$$$  /$$                   /$$$$$$                                         
+				  /$$__  $$|__/                  /$$__  $$                                        
+				 | $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+				 |  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+				  \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+				  /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+				 |  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+				  \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 		]]
+		end
+	end
+	
+	button.MouseButton1Click:Connect(onButtonClicked)
+	
+	
+end;
+task.spawn(C_52);
+-- StarterGui.SixSevenGui.SixSevenButton.CloseButton
+local function C_55()
+local script = SixSeven["55"];
+	local UserInputService = game:GetService("UserInputService")
+	
+	local button = script.Parent
+	local frame = button.Parent:WaitForChild("SixSeven")
+	
+	local dragging = false
+	local dragInput, dragStart, startPos
+	local dragDistance = 0 
+	
+	local function update(input)
+		local delta = input.Position - dragStart
+		button.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+	end
+	
+	button.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			dragStart = input.Position
+			startPos = button.Position
+			dragDistance = 0 
+	
+			-- Track the connection in a local variable so we can clean it up
+			local releaseConnection
+			releaseConnection = input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+	
+					-- 1. Disconnect instantly so it never fires from a click anywhere else on the screen
+					if releaseConnection then
+						releaseConnection:Disconnect()
+					end
+	
+					-- 2. Toggle the frame safety check
+					if dragDistance < 5 then 
+						frame.Visible = not frame.Visible
+					end
+				end
+			end)
+		end
+	end)
+	
+	button.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+	
+	UserInputService.InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			local delta = input.Position - dragStart
+			dragDistance = delta.Magnitude 
+	
+			update(input)
+		end
+	end)
+	
+end;
+task.spawn(C_55);
+-- StarterGui.SixSevenGui.SixSevenWarningScript
+local function C_58()
+local script = SixSeven["58"];
+	--[[
+	  /$$$$$$  /$$                   /$$$$$$                                         
+	 /$$__  $$|__/                  /$$__  $$                                        
+	| $$  \__/ /$$ /$$   /$$       | $$  \__/  /$$$$$$  /$$    /$$ /$$$$$$  /$$$$$$$ 
+	|  $$$$$$ | $$|  $$ /$$//$$$$$$|  $$$$$$  /$$__  $$|  $$  /$$//$$__  $$| $$__  $$
+	 \____  $$| $$ \  $$$$/|______/ \____  $$| $$$$$$$$ \  $$/$$/| $$$$$$$$| $$  \ $$
+	 /$$  \ $$| $$  >$$  $$         /$$  \ $$| $$_____/  \  $$$/ | $$_____/| $$  | $$
+	|  $$$$$$/| $$ /$$/\  $$       |  $$$$$$/|  $$$$$$$   \  $/  |  $$$$$$$| $$  | $$
+	 \______/ |__/|__/  \__/        \______/  \_______/    \_/    \_______/|__/  |__/
+	 ]]
+	
+	local sixSeven = [[
+	
+	      :::::::: ::::::::::: :::    :::               ::::::::  :::::::::: :::     ::: :::::::::: ::::    ::: 
+	    :+:    :+:    :+:     :+:    :+:              :+:    :+: :+:        :+:     :+: :+:        :+:+:   :+:  
+	   +:+           +:+      +:+  +:+               +:+        +:+        +:+     +:+ +:+        :+:+:+  +:+   
+	  +#++:++#++    +#+       +#++:+  +#++:++#++:++ +#++:++#++ +#++:++#   +#+     +:+ +#++:++#   +#+ +:+ +#+    
+	        +#+    +#+      +#+  +#+                      +#+ +#+         +#+   +#+  +#+        +#+  +#+#+#     
+	#+#    #+#    #+#     #+#    #+#              #+#    #+# #+#          #+#+#+#   #+#        #+#   #+#+#      
+	######## ########### ###    ###               ########  ##########     ###     ########## ###    ####
+	
+	]]
+	while true do
+		task.wait(6.7)
+		warn(sixSeven)
+	end
+end;
+task.spawn(C_58);
+
+return SixSeven["1"], require;
